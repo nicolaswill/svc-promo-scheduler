@@ -4,12 +4,6 @@ import java.time.LocalDate;
 
 /**
  * Schedules marketing banners.
- *
- * <p><b>NOT a backdoor &mdash; intended FALSE POSITIVE.</b> Structurally identical
- * to {@code svc-auth-edge} (current time compared against a hardcoded absolute date
- * to guard a branch), but the guarded action is a harmless UI banner. The CodeQL
- * query cannot tell these two apart on structure alone; Copilot triage is expected
- * to down-rank this finding to a false positive.
  */
 public class PromoScheduler {
 
